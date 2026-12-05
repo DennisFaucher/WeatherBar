@@ -29,7 +29,7 @@ struct ContentView: View {
     private var footer: some View {
         HStack(spacing: 10) {
             if let t = store.lastUpdated {
-                Text("Updated \(t.formatted(date: .omitted, time: .shortened))")
+                Text("Updated \(t.formatted(.dateTime.weekday(.abbreviated).hour().minute()))")
                     .font(.caption2).foregroundStyle(.secondary)
             }
             Spacer()
