@@ -3,6 +3,8 @@
 A macOS menu bar app showing current conditions, a 24-hour hourly forecast, and a
 7-day daily forecast from [Pirate Weather](https://pirateweather.net).
 
+<img width="361" height="506" alt="image" src="https://github.com/user-attachments/assets/dd0bf255-9177-49b8-8f07-340257aebfc5" />
+
 ## Build & run
 
 Requires macOS 13+ and a Swift toolchain.
