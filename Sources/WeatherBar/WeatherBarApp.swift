@@ -9,7 +9,10 @@ struct WeatherBarApp: App {
             ContentView()
                 .environmentObject(store)
         } label: {
-            Label(store.menuBarTitle, systemImage: store.menuBarSymbol)
+            HStack(spacing: 4) {
+                Image(systemName: store.menuBarSymbol)
+                Text(store.menuBarTitle)
+            }
         }
         .menuBarExtraStyle(.window)
     }
